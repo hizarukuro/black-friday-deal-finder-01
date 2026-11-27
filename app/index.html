@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Honest Tag — Black Friday Deal Finder</title>
+<meta name="description" content="Real Black Friday deals, checked by hand on Fri 27 Nov 2026, each with an honest tag: New Low, Strong Deal, Routine Sale or Inflated?">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="brand-block">
+      <p class="kicker">Black Friday · Friday 27 November 2026</p>
+      <h1 class="brand">The Honest Tag</h1>
+      <p class="tagline">A deal finder that grades its own deals. Every price below was read
+      today at the store named — or in a deals source that names that store — and every deal
+      carries an honest tag: <em>New Low</em>, <em>Strong Deal</em>, <em>Routine Sale</em> or
+      <em>Inflated?</em>, with the evidence on the card.</p>
+    </div>
+    <aside class="stamp">
+      <p class="stamp-title">Prices checked</p>
+      <p class="stamp-when">Fri 27 Nov 2026<br>~17:31 WIB</p>
+      <p class="stamp-note">Source named on every card. Prices move fast today — the store's
+      price at checkout is the final word.</p>
+    </aside>
+  </header>
+
+  <p class="stats" id="stats"></p>
+
+  <form class="toolbar" id="toolbar" autocomplete="off">
+    <label class="field field-search">
+      <span>Search</span>
+      <input type="search" id="q" placeholder="Try “robot vacuum”, “Sony”, “Kindle”…">
+    </label>
+    <label class="field">
+      <span>Category</span>
+      <select id="category"></select>
+    </label>
+    <label class="field">
+      <span>Store</span>
+      <select id="store"></select>
+    </label>
+    <label class="field">
+      <span>Minimum discount</span>
+      <select id="mindisc">
+        <option value="0">All deals</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Sort by</span>
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Biggest saving ($)</option>
+        <option value="price-low">Price: low to high</option>
+        <option value="price-high">Price: high to low</option>
+      </select>
+    </label>
+  </form>
+
+  <p class="count" id="count"></p>
+
+  <main class="grid" id="grid"></main>
+
+  <section class="grading" id="grading"></section>
+
+  <footer class="footer">
+    <h2>How this ledger was made</h2>
+    <p>Each price was read on Friday 27 November 2026 at the store named on its card, or in a
+    deals source that names that store: the stores' own product pages (Amazon, Best Buy,
+    Target, Walmart), DealNews, Slickdeals, BuyVia's live Amazon Black Friday roundup and
+    Benzinga's Black Friday roundup. A deal whose store link or price we could not pin to a
+    source we actually read is not in this ledger. Discounts are computed from the two prices
+    on each card, so the arithmetic always adds up.</p>
+    <p class="fine">The Honest Tag is an independent deal finder. Store names belong to their
+    owners; links go to the stores' own product pages. Prices and stock can change or sell
+    out at any time during Black Friday.</p>
+  </footer>
+
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
